@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 10vh;
+  box-sizing: border-box;
+}
+
+.slogan {
+  width: 100%;
+  background: #ddd;
+  padding: 6vw 0;
+  font-size: 6vw;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* === 主畫面容器 === */
+.screen {
+  margin-top: 6vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6vh;
+  width: 100%;
+  padding: 0 5vw;
+  box-sizing: border-box;
+}
+
+.label {
+  margin:0;
+  font-size: 6vw;
+}
+.label2 {
+  margin: 0;
+  font-size: 5vw;
+}
+
+.button {
+  margin-top: 8vw;
+  background: #ddd;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  width: 80vw;
+  max-width: 320px;
+  border: none;
+}

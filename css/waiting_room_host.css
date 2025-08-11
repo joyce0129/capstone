@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 10vh;
+  box-sizing: border-box;
+}
+
+.slogan {
+  width: 100%;
+  background: #ddd;
+  padding: 6vw 0;
+  font-size: 6vw;
+  text-align: center;
+  line-height: 1.5;
+}
+/* === 主畫面容器 === */
+.screen {
+  margin-top: 6vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6vh;
+  width: 100%;
+  padding: 0 5vw;
+  box-sizing: border-box;
+}
+.label {
+  margin: 6vw 0;
+  font-size: 5vw;
+}
+
+.player-list {
+  background: #eee;
+  margin: 0 auto;
+  padding: 4vw 0;
+  border-radius: 5vw;
+  width: 80vw;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 4vw;
+  align-items: center;
+}
+
+.player-row {
+  display: flex;
+  align-items: center;
+  gap: 15vw; 
+  width: 90%;
+  padding: 2vw;
+}
+
+.player-avatar {
+  width: 16vw;
+  height: 16vw;
+  object-fit: cover;
+  border-radius: 4vw;
+  background: #ccc;
+}
+
+.player-name {
+  font-size: 5vw;
+  text-align: left;
+}
+
+.leave_button {
+  margin-top: 8vw;
+  background: #ddd;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  width: 40vw;
+  max-width: 320px;
+  border: none;
+}
+
+.next_button {
+  margin-top: 8vw;
+  background:#AAAAAA;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  width: 40vw;
+  max-width: 320px;
+  border: none;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>頒獎台</title>
+  <link rel="stylesheet" href="css/award.css" />
+</head>
+<body>
+  <div class="slogan">頒獎台</div>
+
+  <div class="screen">
+    <!-- Top3 頒獎台 -->
+    <div class="podium">
+      <div class="podium-item second">
+        <div class="avatar"></div>
+        <div class="name" id="p2-name">—</div>
+        <div class="step">2</div>
+      </div>
+
+      <div class="podium-item first">
+        <div class="avatar"></div>
+        <div class="name" id="p1-name">—</div>
+        <div class="step">1</div>
+      </div>
+
+      <div class="podium-item third">
+        <div class="avatar"></div>
+        <div class="name" id="p3-name">—</div>
+        <div class="step">3</div>
+      </div>
+    </div>
+
+    <!-- 排行榜 -->
+    <div class="board">
+  <div class="board-head">
+    <div>排名</div>
+    <div>玩家</div>
+    <div style="text-align:right">分數</div>
+  </div>
+  <div class="board-body" id="board-body"></div>
+  <div class="board-row me" id="my-row"></div> <!-- 固定在底部 -->
+</div>
+
+    <div class="button-row">
+      <button class="leave_button" id="leaveBtn">離開房間</button>
+      <button class="next_button" id="startBtn">再玩一次</button>
+    </div>
+  </div>
+
+  <script src="js/award.js"></script>
+</body>
+</html>

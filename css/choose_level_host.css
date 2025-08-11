@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 10vh;
+  box-sizing: border-box;
+}
+
+.slogan {
+  width: 100%;
+  background: #ddd;
+  padding: 6vw 0;
+  font-size: 6vw;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* 主畫面容器 */
+.screen {
+  margin-top: 6vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6vh;
+  width: 100%;
+  padding: 0 5vw;
+  box-sizing: border-box;
+}
+
+.label {
+  margin: 6vw 0;
+  font-size: 5vw;
+}
+
+.level-list {
+  background: #eee;
+  margin: 0 auto;
+  padding: 4vw 0;
+  border-radius: 5vw;
+  width: 80vw;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 4vw;
+  align-items: center;
+}
+
+.level-item {
+  background: #aaa;
+  border-radius: 5vw;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  padding: 3vw;
+  gap: 4vw;
+  cursor: pointer;
+  transition: transform 0.2s, border 0.2s;
+}
+
+.level-item:hover {
+  transform: scale(1.03);
+}
+
+.level-item.selected {
+  border: 3px solid #000;
+}
+
+.level-image {
+  width: 20vw;
+  height: 14vw;
+  background: #ccc;
+  border-radius: 3vw;
+  object-fit: cover;
+}
+
+.level-name {
+  font-size: 5vw;
+}
+
+.leave_button {
+  margin-top: 8vw;
+  background: #ddd;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  width: 40vw;
+  max-width: 320px;
+  border: none;
+}
+
+.next_button {
+  margin-top: 8vw;
+  background:#AAAAAA;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  width: 40vw;
+  max-width: 320px;
+  border: none;
+}
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 4vw;
+  width: 100%;
+  margin-top: 8vw;
+}

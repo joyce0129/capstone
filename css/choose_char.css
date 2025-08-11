@@ -1,0 +1,139 @@
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 10vh;
+  box-sizing: border-box;
+}
+
+/* === 頂部標語 === */
+.slogan {
+  width: 100%;
+  background: #ddd;
+  padding: 6vw 0;
+  font-size: 6vw;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* === 主畫面容器 === */
+.screen {
+  margin-top: 6vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6vh;
+  width: 100%;
+  padding: 0 5vw;
+  box-sizing: border-box;
+}
+
+/* === 小標題 === */
+.label {
+  font-size: 5vw;
+  margin-bottom: 2vh;
+}
+
+
+.main-character {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4vw;
+}
+
+/* 主角圖 */
+.main-image {
+  width: 36vw;
+  height: 36vw;
+  border-radius: 6vw;
+  background: #ddd;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 能力值區 */
+.stats {
+  font-size: 4.5vw;
+  background: #999;
+  color: #fff;
+  padding: 3vw 4vw;
+  border-radius: 3vw;
+  line-height: 1.8;
+  width: 28vw;
+  box-sizing: border-box;
+}
+
+/* === 角色名稱 === */
+.character-name {
+  background: #ddd;
+  padding: 3vw 6vw;
+  border-radius: 8vw;
+  font-size: 4.5vw;
+  margin: 2vh 0;
+  text-align: center;
+}
+
+/* === 角色縮圖滑動區 === */
+.character-scroll {
+  display: flex;
+  gap: 4vw;
+  overflow-x: auto;
+  padding: 4vw 0;
+  width: 100%;
+  box-sizing: border-box;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.character-thumb {
+  flex: 0 0 auto;
+  width: 20vw;
+  height: 20vw;
+  border-radius: 6vw;
+  background: #ddd;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 2px solid transparent;
+  box-sizing: border-box;
+}
+
+.character-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.character-thumb.active {
+  border-color: #333;
+}
+
+/* === 按鈕 === */
+.button {
+  background: #ddd;
+  font-size: 5vw;
+  padding: 4vw 0;
+  border-radius: 12vw;
+  text-align: center;
+  width: 80vw;
+  max-width: 320px;
+  min-height: 12vw;
+  box-sizing: border-box;
+  border: none;
+}

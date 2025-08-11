@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>角色選擇</title>
+  <link rel="stylesheet" href="css/choose_char.css" />
+  
+
+
+</head>
+<body>
+  <div class="slogan">不會動的玩具<br>才正常吧</div>
+
+  
+  <div class="screen">
+    <label class="label" id="nickname-label">請選擇角色</label>
+
+
+    <!-- 角色圖與能力 -->
+    <div class="main-character">
+      <div class="main-image">
+        <img id="main-character-img" src="images/green.png" alt="green" />
+      </div>
+      <div class="stats">
+        <div>速度：<span id="stat-speed">8</span></div>
+        <div>力量：<span id="stat-power">10</span></div>
+        <div>技巧：<span id="stat-skill">7</span></div>
+      </div>
+    </div>
+
+    <!-- 角色名稱 -->
+    <div class="character-name" id="character-name">green</div>
+
+    <!-- 可滑動角色列表 -->
+    <div class="character-scroll">
+      <div class="character-thumb active" 
+           data-name="red" 
+           data-speed="8" 
+           data-power="10" 
+           data-skill="7">
+        <img src="images/red.png" alt="red" />
+      </div>
+
+      <div class="character-thumb" 
+           data-name="blue" 
+           data-speed="10" 
+           data-power="6" 
+           data-skill="9">
+        <img src="images/blue.png" alt="blue" />
+      </div>
+
+      <div class="character-thumb" 
+           data-name="yellow" 
+           data-speed="7" 
+           data-power="9" 
+           data-skill="8">
+        <img src="images/yellow.png" alt="yellow" />
+      </div>
+      
+      
+    </div>
+
+    <!-- 按鈕 -->
+    <button class="button" id="confirmBtn">確定</button>
+
+  </div>
+<script src="js/choose_char.js"></script>
+</body>
+</html>
